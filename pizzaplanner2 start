@@ -1,13 +1,12 @@
+
 #include <iostream>
 #include <iomanip>
 #include <cmath> // round(), floor(), ceil()
+#include "functions.h"
 
 using namespace std;
-const double GST = 0.05;
 const double SLICES_PER_PIZZA = 8.0;
 
-// ---------------- prototype ---------------
-double calcGst(double subotal);
 
 int main() {
     string partyName;
@@ -94,9 +93,3 @@ and the price of one pizza.
 Everything goes in main(). There are no functions yet. Use named constants for the slices per pizza and the GST rate,
 and choose the right data type for every value.*/
 
-// Purpose:Calculate the GST of the subtotal
-// Input: the subtotal ($)
-// Output:
-double calcGst(double subtotal) {
-    return subtotal * GST;
-}
